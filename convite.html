@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Você recebeu um convite para o Serak</title><meta name="description" content="Convite para o Serak: confira antes de compartilhar."><meta name="robots" content="noindex"><link rel="icon" href="icone.png"><link rel="stylesheet" href="estilo.css"></head>
+<body><main><header><img src="icone.png" alt=""><a href="./">Serak</a></header>
+<h1>Você recebeu um convite 🎁</h1>
+<p>O Serak mostra o que fontes confiáveis dizem sobre um post, vídeo ou frase, antes de você compartilhar. Por enquanto ele é só para convidados.</p>
+<div class="cartao" id="caixa"><strong>Seu código de convite</strong>
+<p id="codigo" style="font-size:28px;font-weight:800;letter-spacing:2px;margin:10px 0">—</p>
+<button id="copiar" type="button" style="font-size:16px;padding:10px 16px;border-radius:10px;border:0;background:#0F766E;color:#fff;font-weight:700">Copiar código</button>
+</div>
+<h2>Como entrar</h2>
+<ul>
+<li><a href="https://play.google.com/store/apps/details?id=br.app.veritas"><strong>Baixe o Serak no Google Play</strong></a> (Android).</li>
+<li>Crie sua conta e, quando o app pedir, digite o código acima.</li>
+<li>Você ganha créditos para as suas primeiras verificações.</li>
+</ul>
+<p class="pequeno">O Serak não é juiz: mostra as provas encontradas para você tirar a sua conclusão. Não é prova nem atestado de nada.</p>
+<nav><a href="./">Início</a><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de uso</a></nav>
+</main>
+<script>
+var c=(new URLSearchParams(location.search).get('c')||'').toUpperCase().replace(/[^A-Z0-9-]/g,'').slice(0,20);
+var el=document.getElementById('codigo'), b=document.getElementById('copiar');
+if(c){el.textContent=c;}else{document.getElementById('caixa').style.display='none';}
+b.onclick=function(){if(navigator.clipboard){navigator.clipboard.writeText(c).then(function(){b.textContent='Copiado ✓';});}};
+</script>
+</body></html>
